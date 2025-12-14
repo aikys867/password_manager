@@ -1,0 +1,19 @@
+﻿<Window x:Class="password_manager.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вход" Width="350" Height="220">
+    <Grid Margin="10">
+        <StackPanel>
+            <Label x:Name="InfoLabel" Content="Введите мастер-пароль"/>
+
+            <Label Content="Мастер-пароль:"/>
+            <PasswordBox x:Name="MasterBox" Margin="0 0 0 10"/>
+
+            <Label x:Name="ConfirmLabel" Content="Повторите пароль:" Visibility="Collapsed"/>
+            <PasswordBox x:Name="ConfirmBox" Margin="0 0 0 10" Visibility="Collapsed"/>
+
+            <Button x:Name="LoginButton" Content="Войти" Width="100" HorizontalAlignment="Center"
+                    Click="Login_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
